@@ -1,9 +1,11 @@
 import axios from 'axios'
 
-const BASE_URL = 'http://localhost:5000' || BACKEND_URL
-const api = axios.create({  
-  baseURL:`${BASE_URL}/api` ,
-  headers:{
+const BASE_URL =
+  process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:5000'
+
+const api = axios.create({
+  baseURL: `${BASE_URL}/api`,
+  headers: {
     'Content-Type': 'application/json'
   }
 })
